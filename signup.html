@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+  <h2>Signup</h2>
+
+  <input type="text" id="name" placeholder="Full Name">
+  <div id="nameError" class="error"></div>
+
+  <input type="text" id="email" placeholder="Email">
+  <div id="emailError" class="error"></div>
+
+  <input type="password" id="password" placeholder="Password">
+  <input type="checkbox" onclick="togglePassword('password')"> Show Password
+  <div id="passwordError" class="error"></div>
+
+  <input type="password" id="confirmPassword" placeholder="Confirm Password">
+  <input type="checkbox" onclick="togglePassword('confirmPassword')"> Show Password
+  <div id="confirmPasswordError" class="error"></div>
+
+  <button onclick="signup()">Signup</button>
+
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
